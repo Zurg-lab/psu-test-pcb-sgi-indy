@@ -8,7 +8,7 @@ PSU_test_PCB: quick test board for the Sony PSU from the Silicon Graphics Indy A
 Background:
 The Silicon Graphics Indy uses a Sony switching power supply (APS-81 family). These supplies are now 30 years old, and many have failed capacitors/tansistors/resitors, burned primary sides ... etc. 
 I was repairing one and wanted to test it without an Indy motherboard. Doing that with loose wires and a multimeter is slow and risky, so I made this board. 
-No need to disassembly the PSU at all, just connect the cables. PSU pinouts were provided by user Elf at https://forums.sgi.sh/.
+No need to disassembly the PSU at all, just connect the cables. PSU pinouts were provided by user Elf at [https://forums.sgi.sh/](https://forums.sgi.sh/index.php?threads/indy-power-supply-information.14/).
 
 What the board does:
 Plugs straight into the PSU's output connector (U1, Molex 39301200). There are no wires to attach.
