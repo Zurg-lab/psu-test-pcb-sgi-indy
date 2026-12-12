@@ -38,3 +38,4 @@ Built and tested on PSU. No issues.
 
 Warning:
 The PSU has dangerous mains voltage inside. Only use the board if you know how to work safely with mains.
+![Board photo](3d.jpg)
